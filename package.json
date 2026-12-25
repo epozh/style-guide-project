@@ -3,6 +3,6 @@
     "lint": "markdownlint-cli2 \"docs/**/*.md\" \"README.md\" \"CONTRIBUTING.md\""
   },
   "devDependencies": {
-    "markdownlint-cli2": "^0.0.0"
+    "markdownlint-cli2": "^0.25.0"
   }
 }
