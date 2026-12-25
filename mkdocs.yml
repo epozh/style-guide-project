@@ -21,6 +21,7 @@ nav:
   - Шаблоны: templates.md
   - Рекомендации: recommendations.md
   - Глоссарий: glossary.md
+  - Доступность текста: accessibility.md
 
 markdown_extensions:
   - tables
